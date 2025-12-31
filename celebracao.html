@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Ano Novo </title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: radial-gradient(circle, #fdfcf0 0%, #e6d5a7 50%, #c5a059 100%);
+            font-family: 'Playfair Display', serif;
+            color: #4a3b1a;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+            padding: 30px 20px;
+            border-radius: 20px;
+            border: 2px solid #d4af37;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            max-width: 90%;
+            width: 450px;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #8a6d3b;
+        }
+
+        .message {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.6rem;
+            margin-bottom: 25px;
+            line-height: 1.3;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        /* Estilo da Miniatura Clicável */
+        .video-thumbnail {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .video-thumbnail:hover {
+            transform: scale(1.03);
+        }
+
+        .video-thumbnail img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Botão de Play sobreposto à imagem */
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 0, 0, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+
+        .play-button::after {
+            content: "";
+            display: block;
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 10px 0 10px 18px;
+            border-color: transparent transparent transparent white;
+            margin-left: 5px;
+        }
+
+        .new-year-badge {
+            font-size: 1rem;
+            background: #d4af37;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        /* Estilo do Botão Voltar */
+        .btn-voltar {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: transparent;
+            color: #8a6d3b;
+            text-decoration: none;
+            border: 1px solid #d4af37;
+            border-radius: 50px;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-voltar:hover {
+            background-color: #d4af37;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="new-year-badge">Para o meu amor</div>
+        <h1>Feliz Ano novo Amor!</h1>
+        
+        <div class="message">
+            Quero te desejar um feliz ano novo, meu bem. Este presente não foi entregue no seu aniversário, pois teve o problema da internet e eu fiquei sem usar o computador. Decidi enviar em uma data especial e fazer uma brincadeira contigo. Pq no ano novo? após ler isso você terá até as 01:30 para pensar na resposta, depois terá que me ligar e passar a noite juntinho comigo, pois eu irei revelar o grande motivo, principalmente do pq eu ter feito o seu presente de aniversário igualzinho aquela cartinha que te mandei junto com os livros. <br>
+            Spoiler: Começa com a letra "A" mas não se resume a apenas isso, tem mais coisas... <br>Enquanto isso, FELIZ ANO NOVO MEU AMOR!! que 2026 seja repleto de coisas boas para nós, TE AMO DEMAIS (CLIQUE NA MÚSICA)
+
+        </div>
+
+        <h2>O que sinto por você</h2>
+        
+       <a href="https://youtu.be/P2qvD7LRBAo?si=YwXDl7pgr7prvNH0" target="_blank" rel="noopener noreferrer" class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/P2qvD7LRBAo/maxresdefault.jpg" alt="Capa da música">
+            <div class="play-button"></div>
+        </a>
+
+        <br>
+        <a href="index.html" class="btn-voltar"> Voltar para a carta</a>
+    </div>
+</body>
+</html>
